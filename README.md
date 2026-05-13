@@ -37,7 +37,7 @@ If you want to modify the code, the project is structured using `customtkinter`,
 
 **Installation:**
 ```bash
-  git clone https://github.com/blesware/ACR-Handbrake.git
+  git clone https://github.com/blesware/acr-handbrake.git
   cd ACR-Handbrake
   pip install -r requirements.txt
 ```
