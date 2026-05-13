@@ -1,0 +1,4 @@
+vgamepad==0.1.0         # Emulate a virtual Xbox 360 controller
+customtkinter==5.2.2    # GUI
+cx-Freeze==8.4.0        # EXE creation
+pygame==2.6.0           # Input reading

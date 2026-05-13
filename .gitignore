@@ -1,0 +1,30 @@
+# Virtual environments
+/.venv/
+venv/
+env/
+
+# Build folders and logs
+/logs/
+/build/
+/dist/
+*.spec
+
+# Local configuration files
+config.json
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE temporary files (PyCharm / VSCode)
+.idea/
+.vscode/
+
+# Windows OS files
+Thumbs.db
+desktop.ini
+
+# Ignore installers and large binary files in assets
+assets/*.exe
+*.msi
